@@ -1,0 +1,18 @@
+{
+    "greeting": {
+        "keywords": ["hello", "hi", "hey", "namaste"],
+        "examples": ["hello", "hi bot"]
+    },
+    "weather": {
+        "keywords": ["weather", "temperature", "rain", "raining", "hot", "cold"],
+        "examples": ["weather in Delhi", "is it raining"]
+    },
+    "news": {
+        "keywords": ["news", "headline", "headlines", "update", "updates"],
+        "examples": ["sports news", "news about cricket"]
+    },
+    "fallback": {
+        "keywords": [],
+        "examples": []
+    }
+}
